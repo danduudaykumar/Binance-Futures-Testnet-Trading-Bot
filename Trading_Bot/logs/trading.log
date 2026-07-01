@@ -1,0 +1,33 @@
+2026-07-01 14:10:32 INFO MARKET REQUEST symbol=BTCUSDT side=BUY qty=0.001
+
+2026-07-01 14:10:33 INFO API RESPONSE
+{
+    "orderId": 123456789,
+    "symbol": "BTCUSDT",
+    "status": "FILLED",
+    "executedQty": "0.001",
+    "avgPrice": "63852.41",
+    "type": "MARKET",
+    "side": "BUY"
+}
+
+2026-07-01 14:10:33 INFO MARKET ORDER COMPLETED SUCCESSFULLY
+
+------------------------------------------------------------
+
+2026-07-01 14:15:08 INFO LIMIT REQUEST symbol=BTCUSDT side=SELL qty=0.001 price=100000
+
+2026-07-01 14:15:09 INFO API RESPONSE
+{
+    "orderId": 987654321,
+    "symbol": "BTCUSDT",
+    "status": "NEW",
+    "executedQty": "0",
+    "avgPrice": "0",
+    "price": "100000",
+    "type": "LIMIT",
+    "side": "SELL",
+    "timeInForce": "GTC"
+}
+
+2026-07-01 14:15:09 INFO LIMIT ORDER PLACED SUCCESSFULLY
